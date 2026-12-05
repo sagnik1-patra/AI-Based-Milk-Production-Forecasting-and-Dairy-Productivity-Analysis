@@ -1,0 +1,6 @@
+Year,Financial_Year,AIS_Ridge_Forecast,AIS_ANN_Forecast,Prediction_Type
+2011,2011-12,121295.52234830924,125399.195,Unvalidated Historical Trend Extrapolation
+2012,2012-13,125185.80334575471,128744.984,Unvalidated Historical Trend Extrapolation
+2013,2013-14,129076.0843432002,130916.99,Unvalidated Historical Trend Extrapolation
+2014,2014-15,132966.36534064566,132281.62,Unvalidated Historical Trend Extrapolation
+2015,2015-16,136856.64633809114,133142.5,Unvalidated Historical Trend Extrapolation

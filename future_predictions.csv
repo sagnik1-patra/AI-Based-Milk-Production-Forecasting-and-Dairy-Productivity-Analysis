@@ -1,0 +1,6 @@
+Year,Financial_Year,Linear_Forecast,ANN_Forecast,Prediction_Type
+2011,2011-12,121295.73454545456,125640.336,Historical Trend Extrapolation
+2012,2012-13,125186.05090909092,128163.51,Historical Trend Extrapolation
+2013,2013-14,129076.36727272728,129444.82,Historical Trend Extrapolation
+2014,2014-15,132966.68363636365,130144.055,Historical Trend Extrapolation
+2015,2015-16,136857.0,130563.43,Historical Trend Extrapolation

@@ -1,0 +1,58 @@
+project:
+  name: AI-Based Milk Production Forecasting and Dairy Productivity Analysis
+  version: 1.0.0
+  task: Regression and Time-Series Forecasting
+dataset:
+  file_path: C:\Users\sagni\Downloads\AI-Based Milk Production Forecasting and Dairy
+    Productivity Analysis\PRODUCTION_OF_MILK.xls
+  sheet_name: Production of milk - All India
+  extraction_method: Vertical layout
+  total_records: 11
+  start_year: 2000
+  end_year: 2010
+  features:
+  - Year
+  target: Total_Milk_Production
+training:
+  split_method: Chronological
+  training_samples: 8
+  testing_samples: 3
+  random_state: 42
+  final_model_uses_all_data: true
+machine_learning:
+  best_model: Linear Regression
+  selection_metric: RMSE
+  models:
+  - Linear Regression
+  - Ridge Regression
+  - Random Forest
+  - Gradient Boosting
+  - Extra Trees
+  - Support Vector Regression
+ann:
+  input_features: 1
+  hidden_layers:
+  - 8
+  - 4
+  activation: tanh
+  output_activation: linear
+  optimizer: Adam
+  learning_rate: 0.005
+  loss: mse
+  maximum_epochs: 300
+  selected_epochs: 213
+  batch_size: 2
+forecasting:
+  model: Linear Regression
+  forecast_years: 5
+  start_year: 2011
+  end_year: 2015
+output_files:
+  h5_model: C:\Users\sagni\Downloads\AI-Based Milk Production Forecasting and Dairy
+    Productivity Analysis\milk_production_model.h5
+  pkl_model: C:\Users\sagni\Downloads\AI-Based Milk Production Forecasting and Dairy
+    Productivity Analysis\milk_production_model.pkl
+  yaml_config: C:\Users\sagni\Downloads\AI-Based Milk Production Forecasting and Dairy
+    Productivity Analysis\config.yaml
+  json_metadata: C:\Users\sagni\Downloads\AI-Based Milk Production Forecasting and
+    Dairy Productivity Analysis\metadata.json

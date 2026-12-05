@@ -1,0 +1,35 @@
+{
+    "algorithm": "AIS-CLONALG",
+    "best_regression_model": "AIS Ridge Regression",
+    "best_overall_validation_model": "Baseline Linear Regression",
+    "best_validation_rmse": 2642.577682165489,
+    "best_regression_test_metrics": {
+        "R2_Score": 0.3139272748439802,
+        "R2_Percent": 31.39272748439802,
+        "MAE": 3581.7080377418024,
+        "MSE": 21200947.09254269,
+        "RMSE": 4604.44861981787,
+        "MAPE": 3.023080911849038
+    },
+    "baseline_metrics": {
+        "R2_Score": 0.3139880409585326,
+        "R2_Percent": 31.39880409585326,
+        "MAE": 3581.471428571434,
+        "MSE": 21199069.30447095,
+        "RMSE": 4604.24470510321,
+        "MAPE": 3.022874906996946
+    },
+    "ann_metrics": {
+        "R2_Score": -1.1334557249746977,
+        "R2_Percent": -113.34557249746977,
+        "MAE": 6492.907812500004,
+        "MSE": 65927824.10812911,
+        "RMSE": 8119.595070453274,
+        "MAPE": 5.489648617488489
+    },
+    "dataset_records": 11,
+    "training_records": 8,
+    "testing_records": 3,
+    "forecast_start": 2011,
+    "forecast_end": 2015
+}

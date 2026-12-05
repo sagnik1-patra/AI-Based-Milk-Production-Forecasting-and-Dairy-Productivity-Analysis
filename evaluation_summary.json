@@ -1,0 +1,31 @@
+{
+    "project": "AI-Based Milk Production Forecasting and Dairy Productivity Analysis",
+    "dataset_records": 11,
+    "training_samples": 8,
+    "testing_samples": 3,
+    "best_saved_ml_model": "Linear Regression",
+    "lowest_rmse_model": "Linear Regression",
+    "lowest_rmse": 4604.24470510321,
+    "recreated_test_metrics": {
+        "R2": 0.3139880409585326,
+        "MAE": 3581.471428571434,
+        "RMSE": 4604.24470510321
+    },
+    "historical_statistics": {
+        "minimum_production": 80607.0,
+        "maximum_production": 121848.0,
+        "average_production": 97953.83636363636,
+        "average_growth_percent": 4.231376448519484
+    },
+    "forecast_period": {
+        "start_year": 2011,
+        "end_year": 2015
+    },
+    "limitations": [
+        "Small historical dataset",
+        "R2 is not classification accuracy",
+        "Model selection used the original holdout period",
+        "Final deployment models were fitted on all data",
+        "Future predictions are unvalidated extrapolations"
+    ]
+}

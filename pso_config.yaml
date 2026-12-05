@@ -1,0 +1,60 @@
+project:
+  name: AI-Based Milk Production Forecasting and Dairy Productivity Analysis
+  optimization: Particle Swarm Optimization
+  version: 1.0.0
+dataset:
+  path: C:\Users\sagni\Downloads\AI-Based Milk Production Forecasting and Dairy Productivity
+    Analysis\PRODUCTION_OF_MILK.xls
+  sheet: Production of milk - All India
+  records: 11
+  features:
+  - Year
+  target: Total_Milk_Production
+  start_year: 2000
+  end_year: 2010
+pso_configuration:
+  swarm_size: 12
+  iterations: 15
+  maximum_inertia: 0.9
+  minimum_inertia: 0.4
+  cognitive_coefficient: 1.5
+  social_coefficient: 1.5
+  velocity_limit: 0.2
+  fitness_function: Validation RMSE
+  ann_swarm_size: 6
+  ann_iterations: 5
+training:
+  training_samples: 8
+  testing_samples: 3
+  validation: TimeSeriesSplit
+  validation_splits: 2
+  random_state: 42
+best_model: PSO Ridge Regression
+optimized_parameters:
+  Ridge Regression:
+    alpha: 0.00010000000000000009
+  Random Forest:
+    n_estimators: 58
+    max_depth: 3
+    min_samples_split: 2
+  Gradient Boosting:
+    n_estimators: 129
+    learning_rate: 0.28820288741310923
+    max_depth: 3
+  Extra Trees:
+    n_estimators: 160
+    max_depth: 4
+    min_samples_split: 2
+  Support Vector Regression:
+    C: 999999.9999999995
+    epsilon: 1.0
+  KNN Regression:
+    n_neighbors: 1
+    p: 2
+  ANN:
+    units1: 14
+    units2: 5
+    learning_rate: 0.005240887263266605
+    epochs: 62
+forecast_years: 5
+output_prefix: pso_

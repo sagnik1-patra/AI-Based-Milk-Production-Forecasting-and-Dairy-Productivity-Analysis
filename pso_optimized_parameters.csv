@@ -1,0 +1,19 @@
+Model,Parameter,Optimized_Value
+Ridge Regression,alpha,0.00010000000000000009
+Random Forest,n_estimators,58.0
+Random Forest,max_depth,3.0
+Random Forest,min_samples_split,2.0
+Gradient Boosting,n_estimators,129.0
+Gradient Boosting,learning_rate,0.28820288741310923
+Gradient Boosting,max_depth,3.0
+Extra Trees,n_estimators,160.0
+Extra Trees,max_depth,4.0
+Extra Trees,min_samples_split,2.0
+Support Vector Regression,C,999999.9999999995
+Support Vector Regression,epsilon,1.0
+KNN Regression,n_neighbors,1.0
+KNN Regression,p,2.0
+ANN,units1,14.0
+ANN,units2,5.0
+ANN,learning_rate,0.005240887263266605
+ANN,epochs,62.0
